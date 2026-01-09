@@ -1,0 +1,60 @@
+/log
+/log/*
+
+# 忽略 SQLite 数据库文件
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+./db
+
+# 忽略 IDE 配置 (防止队友编辑器配置冲突)
+.vscode/
+.idea/
+
+# 忽略 Wails/前端 构建产物
+frontend-svelte/dist/
+frontend-react/dist/
+frontend-svelte/node_modules/
+frontend-svelte/node_modules/**
+frontend-react/node_modules/
+frontend-react/node_modules/**
+build/
+bin/
+
+# 忽略 OS 垃圾文件
+.DS_Store
+Thumbs.db
+/assets/用户交互流程.drawio
+/assets/.$用户交互流程.drawio.bkp
+/tmp/
+
+# 忽略课设小组文档
+docs/悄悄话.md
+/.obsidian/
+/backend/main.exe
+/backend/tests/hub-test/job-hub/log/
+/backend/tests/hub-test/job-hub/db/
+
+# 忽略测试文件
+/backend/tests/llm-test/config.yaml
+/backend/tests/tpl-render-test/config.yaml
+**/*.yaml
+/backend/templates/prompts
+结课报告.md
+assets/.$架构图.drawio.bkp
+assets/架构图.drawio
+assets/架构图.drawio.png
+*.tar
+结课报告.md
+结课报告.md
+结课报告.md
+docs/项目分期规划/【Gemini】V1.4.x版本规划-2.0.md
+docs/项目分期规划/【Gemini】V1.5.x版本规划-1.0.md
+docs/项目分期规划/【Gemini】项目v1.4.3+ 项目规划.md
+docs/项目分期规划/项目最终规划.md
+docs/项目中期进度报告.md
+docs/项目进一步报告.md
+docs/开发日志/AST库应用/学习路线.md
+backend/start.ps1
+backend/tests/ast-tech-verify/src.txt

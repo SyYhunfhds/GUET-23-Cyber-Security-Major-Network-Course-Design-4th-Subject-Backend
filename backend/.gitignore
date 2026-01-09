@@ -1,0 +1,22 @@
+tmp
+tmp/main.exe
+
+.idea
+.vscode
+
+./**/*.yaml
+/config.yaml
+/log/
+/accounts.txt
+/accounts-with-profile.txt
+
+**/*.bak
+/ems/resources/templates/ems-profile.html.bak
+
+# 忽略 SQLite 数据库文件
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+/db/
+/scratch/
